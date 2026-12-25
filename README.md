@@ -26,4 +26,21 @@ Each task demonstrates the practical application of Python.
 - Build more practical Python projects.
 - Improve code efficiency and readability.
 
+## 📸 Output Screenshots
 
+The following screenshots demonstrate the execution and output of the Python programs.
+
+### ✅ Output 1
+![Python Output 1](https://github.com/user-attachments/assets/ebb3ed56-f059-4184-99b5-cc4ba93a224b)
+
+### ✅ Output 2
+![Python Output 2](https://github.com/user-attachments/assets/2ccb3d8d-3b63-4a11-bf4c-2cd3337ff8a0)
+
+### ✅ Output 3
+![Python Output 3](https://github.com/user-attachments/assets/6afb25b9-787f-47e1-813c-e03b010ae651)
+
+### ✅ Output 4
+![Python Output 4](https://github.com/user-attachments/assets/49e3d4ff-ce78-4e0f-9451-c14cb8987488)
+
+### ✅ Output 5
+![Python Output 5](https://github.com/user-attachments/assets/d626464d-560b-4d1f-bd56-7a0ac9c630f4)
